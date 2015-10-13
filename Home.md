@@ -15,6 +15,7 @@ Hardware list:
 - 1x4 pin header for the RGB output (or solder the RGB strip with cable directly to the PCB)
 - 1×XM1584 3A Step Down Module (don't forget to set it to 3.3v before soldering it to the PCB!! Or at least solder the ESP after setting up the step down module to 3.3v)
 - 1x12V power supply - Choose according to how much RGB led you want to connect + a little bit power for the ESP8266.
+- Some RGB Led Strip
 
 You can find the hardware in this Ebay collection: <http://r.ebay.com/Bgfm07>  
 
